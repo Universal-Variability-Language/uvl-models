@@ -1,0 +1,35 @@
+features
+    Root
+        optional
+            A {Price 2.5, Name 'Alpha'}
+            B {Price 4, Name 'Beta'}
+            C
+            String Description
+
+constraints
+    A
+    !B
+    A & B
+    A | B
+    A => B
+    A <=> B
+    !(A | B) => C
+    A.Price == B.Price
+    A.Price != B.Price
+    A.Price < B.Price
+    A.Price <= B.Price
+    A.Price > B.Price
+    A.Price >= B.Price
+    A.Price + B.Price == 6.5
+    B.Price - A.Price == 1.5
+    A.Price * B.Price == 10
+    B.Price / A.Price == 1.6
+    A.Price * (B.Price + 1) > 0
+    Description == 'example'
+    sum(Price) > 0
+    sum(Price, A) > 0
+    avg(Price) > 0
+    avg(Price, B) > 0
+    floor(A.Price) == 2
+    ceil(A.Price) == 3
+    len(A.Name) == 5
