@@ -1,0 +1,6 @@
+features
+    R
+        mandatory
+            B {Price 3.7}
+constraints
+    floor(B.Price) == 3
